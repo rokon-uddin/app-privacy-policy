@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – PixPerfect</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0f0f0f;
+      --surface: #1a1a1a;
+      --border: #2a2a2a;
+      --accent: #6c63ff;
+      --accent-soft: rgba(108, 99, 255, 0.12);
+      --text-primary: #f0f0f0;
+      --text-secondary: #a0a0a0;
+      --text-muted: #606060;
+      --radius: 12px;
+      --max-width: 760px;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      padding: 48px 24px 80px;
+    }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+
+    .app-icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 18px;
+      display: block;
+      margin: 0 auto 20px;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      color: var(--text-primary);
+    }
+
+    header p {
+      margin-top: 8px;
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(108, 99, 255, 0.3);
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      margin-top: 12px;
+      letter-spacing: 0.3px;
+    }
+
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 28px;
+      margin-bottom: 48px;
+    }
+
+    .toc h2 {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .toc ol {
+      padding-left: 20px;
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+    }
+
+    .toc ol li { margin-bottom: 6px; }
+
+    .toc a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .toc a:hover { text-decoration: underline; }
+
+    section {
+      margin-bottom: 44px;
+    }
+
+    section h2 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      scroll-margin-top: 24px;
+    }
+
+    section h2 .section-num {
+      color: var(--accent);
+      margin-right: 8px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    p { margin-bottom: 12px; color: var(--text-secondary); }
+
+    ul, ol {
+      padding-left: 22px;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+
+    li { margin-bottom: 6px; }
+
+    .highlight-box {
+      background: var(--accent-soft);
+      border: 1px solid rgba(108, 99, 255, 0.25);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin: 20px 0;
+    }
+
+    .highlight-box p {
+      color: var(--text-primary);
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    .highlight-box strong { color: var(--accent); }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 20px 0;
+    }
+
+    @media (max-width: 560px) {
+      .info-grid { grid-template-columns: 1fr; }
+    }
+
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+    }
+
+    .info-card .label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .info-card .value {
+      font-size: 0.9rem;
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    .info-card a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .info-card a:hover { text-decoration: underline; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.875rem;
+      margin: 16px 0;
+    }
+
+    th {
+      text-align: left;
+      padding: 10px 14px;
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--border);
+    }
+
+    td {
+      padding: 12px 14px;
+      color: var(--text-secondary);
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: rgba(255,255,255,0.02); }
+
+    .chip {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 600;
+    }
+
+    .chip-green  { background: rgba(52,211,153,0.15); color: #34d399; }
+    .chip-yellow { background: rgba(251,191,36,0.15);  color: #fbbf24; }
+    .chip-blue   { background: rgba(96,165,250,0.15);  color: #60a5fa; }
+
+    footer {
+      text-align: center;
+      margin-top: 64px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.8rem;
+    }
+
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <img class="app-icon" src="pix-perfect.png" alt="PixPerfect app icon" />
+    <h1>Privacy Policy</h1>
+    <p>PixPerfect — AI Photo Editor</p>
+    <span class="badge">Last updated: June 11, 2026</span>
+  </header>
+
+  <nav class="toc" aria-label="Table of contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#data-collected">Data We Collect</a></li>
+      <li><a href="#on-device">On-Device Processing</a></li>
+      <li><a href="#photo-library">Photo Library Access</a></li>
+      <li><a href="#purchases">In-App Purchases</a></li>
+      <li><a href="#analytics">Analytics &amp; Crash Reporting</a></li>
+      <li><a href="#children">Children's Privacy</a></li>
+      <li><a href="#data-retention">Data Retention</a></li>
+      <li><a href="#your-rights">Your Rights</a></li>
+      <li><a href="#changes">Changes to This Policy</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ol>
+  </nav>
+
+  <section id="overview">
+    <h2><span class="section-num">1.</span>Overview</h2>
+    <div class="highlight-box">
+      <p><strong>Short version:</strong> PixPerfect processes all photos entirely on your device using on-device AI models. We do not upload, transmit, or store your photos or editing data on any server. Your images never leave your device.</p>
+    </div>
+    <p>PixPerfect ("we", "our", or "the app") is an iOS application developed by Mohammed Rokon Uddin that provides AI-powered photo editing, including object selection and inpainting (object removal). This Privacy Policy explains what information we handle and how.</p>
+    <p>By using PixPerfect, you agree to the practices described in this policy.</p>
+  </section>
+
+  <section id="data-collected">
+    <h2><span class="section-num">2.</span>Data We Collect</h2>
+    <p>The table below summarises every category of data that PixPerfect touches:</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Data Category</th>
+          <th>Collected?</th>
+          <th>Leaves Device?</th>
+          <th>Purpose</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Photos &amp; images you edit</td>
+          <td><span class="chip chip-green">Local only</span></td>
+          <td>No</td>
+          <td>AI processing (inpainting, segmentation)</td>
+        </tr>
+        <tr>
+          <td>Purchase &amp; subscription status</td>
+          <td><span class="chip chip-blue">Via Apple</span></td>
+          <td>Apple servers only</td>
+          <td>Unlocking Pro features</td>
+        </tr>
+        <tr>
+          <td>App preferences (brush size, tool state)</td>
+          <td><span class="chip chip-green">Local only</span></td>
+          <td>No</td>
+          <td>Persisting your settings via UserDefaults</td>
+        </tr>
+        <tr>
+          <td>Crash logs</td>
+          <td><span class="chip chip-yellow">System</span></td>
+          <td>Apple only (if you opt in via iOS settings)</td>
+          <td>Diagnosing and fixing bugs</td>
+        </tr>
+        <tr>
+          <td>Device identifiers / advertising IDs</td>
+          <td>Not collected</td>
+          <td>N/A</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>Location data</td>
+          <td>Not collected</td>
+          <td>N/A</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>Contacts, microphone, camera</td>
+          <td>Not accessed</td>
+          <td>N/A</td>
+          <td>—</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="on-device">
+    <h2><span class="section-num">3.</span>On-Device AI Processing</h2>
+    <p>All AI features in PixPerfect run entirely on your device using Apple's CoreML framework and bundled machine-learning models:</p>
+    <ul>
+      <li><strong>LaMa (Large Mask inpainting)</strong> — removes selected objects and fills the region realistically.</li>
+      <li><strong>DeepLabV3</strong> — performs semantic segmentation to identify objects in a photo.</li>
+      <li><strong>Apple Vision framework</strong> — assists with object detection and selection refinement.</li>
+    </ul>
+    <p>These models are embedded in the app and execute locally using your device's Neural Engine or GPU. No image data, model inputs, or outputs are transmitted to any external server.</p>
+  </section>
+
+  <section id="photo-library">
+    <h2><span class="section-num">4.</span>Photo Library Access</h2>
+    <p>PixPerfect requests access to your photo library solely to allow you to select images for editing. Specifically:</p>
+    <ul>
+      <li>We request <strong>read access</strong> when you open an image for editing.</li>
+      <li>We request <strong>write access</strong> only when you choose to save an edited photo back to your library.</li>
+      <li>We never read, index, scan, or analyse photos beyond the single image you explicitly open.</li>
+    </ul>
+    <p>You can revoke photo library access at any time via <strong>Settings → Privacy &amp; Security → Photos → PixPerfect</strong>.</p>
+  </section>
+
+  <section id="purchases">
+    <h2><span class="section-num">5.</span>In-App Purchases</h2>
+    <p>PixPerfect offers an optional Pro upgrade (product ID: <code>com.rokon.uddin.PixPerfect.pro</code>) that unlocks unlimited exports and additional features. All purchase and payment processing is handled entirely by Apple via StoreKit. We:</p>
+    <ul>
+      <li>Never see, store, or process your payment card or banking information.</li>
+      <li>Only receive a verification token from Apple confirming whether a valid purchase exists.</li>
+      <li>Store a local boolean flag on your device indicating Pro status.</li>
+    </ul>
+    <p>For questions about billing, refunds, or subscription management, please contact Apple Support or visit <a href="https://reportaproblem.apple.com" style="color:var(--accent);">reportaproblem.apple.com</a>.</p>
+  </section>
+
+  <section id="analytics">
+    <h2><span class="section-num">6.</span>Analytics &amp; Crash Reporting</h2>
+    <p>PixPerfect does not integrate any third-party analytics SDK (e.g., Firebase, Mixpanel, Amplitude). We do not track feature usage, session duration, or any behavioural metrics.</p>
+    <p>iOS may collect anonymised crash reports and device diagnostics if you have enabled <strong>Share iPhone Analytics</strong> in your iOS settings. This data is governed by Apple's Privacy Policy and is not directly accessible to us unless Apple surfaces it through App Store Connect aggregated crash reports.</p>
+  </section>
+
+  <section id="children">
+    <h2><span class="section-num">7.</span>Children's Privacy</h2>
+    <p>PixPerfect is not directed at children under the age of 13 (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided personal information, please contact us and we will take steps to delete it.</p>
+  </section>
+
+  <section id="data-retention">
+    <h2><span class="section-num">8.</span>Data Retention</h2>
+    <p>Because all data remains on your device, you control its lifecycle:</p>
+    <ul>
+      <li><strong>App preferences</strong> are stored in UserDefaults and are deleted when you delete the app.</li>
+      <li><strong>Edited photos</strong> you save go to your own photo library and are managed by you through the Photos app.</li>
+      <li><strong>Purchase status</strong> is restorable at any time through Apple's StoreKit restore-purchases mechanism.</li>
+    </ul>
+    <p>Deleting PixPerfect from your device removes all locally stored app data immediately.</p>
+  </section>
+
+  <section id="your-rights">
+    <h2><span class="section-num">9.</span>Your Rights</h2>
+    <p>Because PixPerfect does not collect or store personal data on our servers, most traditional data-subject requests (access, erasure, portability) are satisfied by you directly through your device. However, you have the right to:</p>
+    <ul>
+      <li>Revoke photo library permission at any time via iOS Settings.</li>
+      <li>Delete all app data by uninstalling PixPerfect.</li>
+      <li>Contact us with any privacy question or concern (see below).</li>
+    </ul>
+    <p>If you are a resident of the European Economic Area, United Kingdom, or California, you may have additional rights under GDPR, UK GDPR, or CCPA respectively. Contact us to exercise any of these rights.</p>
+  </section>
+
+  <section id="changes">
+    <h2><span class="section-num">10.</span>Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time to reflect changes in the app or applicable law. When we make material changes, we will update the "Last updated" date at the top of this page and, where appropriate, notify you through an in-app notice or App Store release notes.</p>
+    <p>Continued use of the app after changes are posted constitutes your acceptance of the updated policy.</p>
+  </section>
+
+  <section id="contact">
+    <h2><span class="section-num">11.</span>Contact Us</h2>
+    <p>If you have questions, concerns, or requests regarding this Privacy Policy or PixPerfect's data practices, please reach out:</p>
+    <div class="info-grid">
+      <div class="info-card">
+        <div class="label">Developer</div>
+        <div class="value">Mohammed Rokon Uddin</div>
+      </div>
+      <div class="info-card">
+        <div class="label">Email</div>
+        <div class="value"><a href="mailto:shoaib.rokon@gmail.com">shoaib.rokon@gmail.com</a></div>
+      </div>
+      <div class="info-card">
+        <div class="label">App</div>
+        <div class="value">PixPerfect</div>
+      </div>
+      <div class="info-card">
+        <div class="label">Bundle ID</div>
+        <div class="value">com.rokon.uddin.PixPerfect</div>
+      </div>
+    </div>
+    <p>We aim to respond to all privacy-related enquiries within 30 days.</p>
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2026 Mohammed Rokon Uddin · PixPerfect</p>
+  <p style="margin-top:6px;">
+    <a href="mailto:shoaib.rokon@gmail.com">shoaib.rokon@gmail.com</a>
+  </p>
+</footer>
+
+</body>
+</html>
